@@ -1,4 +1,4 @@
-Absolument ! Voici une description parfaite pour votre fichier README.md sur GitHub, rédigée en anglais et mettant l'accent sur les points que vous avez demandés.
+
 
 🚢 Titanic Survival Prediction
 A simple, beginner-friendly notebook for the classic Kaggle "Titanic: Machine Learning from Disaster" competition.
